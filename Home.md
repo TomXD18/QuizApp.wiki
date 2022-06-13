@@ -19,4 +19,4 @@ REST API
 
 [Fuel](https://github.com/kittinunf/fuel)
 
-[Android Spinner](https://code.tutsplus.com/tutorials/how-to-add-a-dropdown-menu-in-android-studio--cms-37860)
+[Android Spinner](https://code.tutsplus.com/tutorials/how-to-add-a-dropdown-menu-in-android-studio--cms-37860) oder [Android Developrt Docs](https://developer.android.com/guide/topics/ui/controls/spinner)
