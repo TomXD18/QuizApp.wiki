@@ -16,4 +16,7 @@ REST API
 ## Hilfreiche Dokumentationen
 
 [Android Navigation](https://developer.android.com/guide/navigation/navigation-getting-started)
+
 [Fuel](https://github.com/kittinunf/fuel)
+
+[Android Spinner](https://code.tutsplus.com/tutorials/how-to-add-a-dropdown-menu-in-android-studio--cms-37860)
