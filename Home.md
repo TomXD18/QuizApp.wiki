@@ -19,6 +19,8 @@ REST API
 
 [Fuel](https://github.com/kittinunf/fuel)
 
+[Fuel Android Example](https://medium.com/@mendhie/making-http-requests-in-android-kotlin-with-fuel-eb5d7b8bc87b)
+
 [Android Spinner](https://code.tutsplus.com/tutorials/how-to-add-a-dropdown-menu-in-android-studio--cms-37860) oder [Android Developrt Docs](https://developer.android.com/guide/topics/ui/controls/spinner)
 
 [Intent Example (Medium)](https://medium.com/@haxzie/using-intents-and-extras-to-pass-data-between-activities-android-beginners-guide-565239407ba0)
