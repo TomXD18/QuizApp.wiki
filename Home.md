@@ -1,6 +1,6 @@
 # Aufgabenstellung Quiz App
 
-Android QuizApp mit der Trivia API implementieren
+Android QuizApp mit der Trivia API implementieren wie bspw. hier beschrieben [Android QuizApp](https://www.youtube.com/watch?v=b21fiIyOW4A)
 
 - 2 Pages
     - 1 Seite Einstellung der Quizkategorien / Schwierigkeitslevel und Quizstart
