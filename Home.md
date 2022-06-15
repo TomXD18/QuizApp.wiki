@@ -20,3 +20,7 @@ REST API
 [Fuel](https://github.com/kittinunf/fuel)
 
 [Android Spinner](https://code.tutsplus.com/tutorials/how-to-add-a-dropdown-menu-in-android-studio--cms-37860) oder [Android Developrt Docs](https://developer.android.com/guide/topics/ui/controls/spinner)
+
+[Intent Example (Medium)](https://medium.com/@haxzie/using-intents-and-extras-to-pass-data-between-activities-android-beginners-guide-565239407ba0)
+
+[Intent (Google)](https://developer.android.com/reference/android/content/Intent)
